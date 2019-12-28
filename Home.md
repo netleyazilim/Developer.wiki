@@ -1,0 +1,1 @@
+Netle yazılım çözümlerine ilişkin bilgileri geliştirici ağımız ile bu ortamda paylaşacağız.
